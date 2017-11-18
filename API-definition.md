@@ -13,10 +13,10 @@ Welcome to the car-agents wiki!
 ```
 [
   {
-    status: FREE | OCCUPIED,
+    status: "free" | "occupied",
     long: 27.1,
     lat: 31.3,
-    id: "GFDSAHOFDSHAUFSAZFSAHFFHDSIAHDISAHIDJFDSKAJDSA",
+    owner: "GFDSAHOFDSHAUFSAZFSAHFFHDSIAHDISAHIDJFDSKAJDSA",
     address: "TIZODOIHIDSHAUGIDSGAIDSAHODSGIDSAIUDSADSAOI",
     price: 0.02
   },
