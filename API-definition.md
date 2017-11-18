@@ -5,7 +5,7 @@ Welcome to the car-agents wiki!
 ## Customer
 
 ### Search
-`GET/ search?long=27.1&lat=31.2`
+`GET/ search?long=27.1&lat=31.2&radius=1`
 
 **Response**
 
