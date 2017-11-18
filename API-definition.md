@@ -1,7 +1,10 @@
 Welcome to the car-agents wiki!
 
 # API definition
-## Search
+
+## Customer
+
+### Search
 `GET/ search?long=27.1&lat=31.2`
 
 **Response**
@@ -10,11 +13,12 @@ Welcome to the car-agents wiki!
 ```
 [
   {
-    time: timestamp,
+    status: FREE | OCCUPIED,
     long: 27.1,
     lat: 31.3,
     id: "GFDSAHOFDSHAUFSAZFSAHFFHDSIAHDISAHIDJFDSKAJDSA",
     address: "TIZODOIHIDSHAUGIDSGAIDSAHODSGIDSAIUDSADSAOI",
+    price: 0.02
   },
   {
     ...
@@ -22,28 +26,19 @@ Welcome to the car-agents wiki!
 ]
 ```
 
-## Report
-`POST/ report`
-
-`Content-Type: application/json`
-```
-{
-  time: timestamp,
-  long: 27.1,
-  lat: 31.3,
-  id: "GFDSAHOFDSHAUFSAZFSAHFFHDSIAHDISAHIDJFDSKAJDSA",
-  address: "TIZODOIHIDSHAUGIDSGAIDSAHODSGIDSAIUDSADSAOI",
-}
-```
+### Pay
+`GET/ pay?address=FDSGALFGZUFDSDUSAFUDKSFADSADSADSA`
 
 **Response**
 
 None
 
-## Donate
-`GET/ donate?address=FDSGALFGZUFDSDUSAFUDKSFADSADSADSA`
+## Vendor
+### Update Status
+`GET/ updateStation?id=stationID&status=FREE`
 
 **Response**
 
 None
+
 
