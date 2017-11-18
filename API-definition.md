@@ -2,10 +2,12 @@ Welcome to the car-agents wiki!
 
 # API definition
 ## Search
-GET/ search?long=27.1&lat=31.2
+`GET/ search?long=27.1&lat=31.2`
 
 **Response**
-Content-Type: application/json
+
+`Content-Type: application/json`
+```
 [
   {
     time: timestamp,
@@ -18,11 +20,13 @@ Content-Type: application/json
     ...
   }
 ]
+```
 
 ## Report
-POST/ report
+`POST/ report`
 
-Content-Type: application/json
+`Content-Type: application/json`
+```
 {
   time: timestamp,
   long: 27.1,
@@ -30,8 +34,9 @@ Content-Type: application/json
   id: "GFDSAHOFDSHAUFSAZFSAHFFHDSIAHDISAHIDJFDSKAJDSA",
   address: "TIZODOIHIDSHAUGIDSGAIDSAHODSGIDSAIUDSADSAOI",
 }
-
+```
 
 **Response**
+
 None
 
