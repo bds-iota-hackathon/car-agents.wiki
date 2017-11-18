@@ -40,3 +40,10 @@ Welcome to the car-agents wiki!
 
 None
 
+## Donate
+`GET/ donate?address=FDSGALFGZUFDSDUSAFUDKSFADSADSADSA`
+
+**Response**
+
+None
+
