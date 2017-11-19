@@ -9,7 +9,7 @@ Welcome to the car-agents wiki!
 
 **Example with working data**
 
-`http://localhost:8888/api/search?status=free&lat=54&lon=18&radius=2`
+`http://localhost:8888/api/search?lat=54&lon=18&radius=2`
 
 **Response**
 
