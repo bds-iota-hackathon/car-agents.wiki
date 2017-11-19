@@ -35,7 +35,7 @@ Welcome to the car-agents wiki!
 
 **Response**
 
-Transaction hash
+Bundle hash
 
 ## Vendor
 ### Update Status
