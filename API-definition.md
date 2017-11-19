@@ -7,6 +7,12 @@ Welcome to the car-agents wiki!
 ### Search
 `GET/ search?long=27.1&lat=31.2&radius=1`
 
+**Example with working data**
+
+```
+http://localhost:8888/api/search?status=free&lat=54&lon=18&radius=2
+```
+
 **Response**
 
 `Content-Type: application/json`
