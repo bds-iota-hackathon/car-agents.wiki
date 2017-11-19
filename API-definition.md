@@ -35,7 +35,7 @@ Welcome to the car-agents wiki!
 
 **Response**
 
-None
+Transaction hash
 
 ## Vendor
 ### Update Status
