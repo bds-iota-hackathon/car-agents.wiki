@@ -4,7 +4,7 @@
 
 ## User interface:
 
-- Step 1: [map](https://github.com/bds-iota-hackathon/car-agents/blob/master/map.png)
+- Step 1: ![map](https://github.com/bds-iota-hackathon/car-agents/blob/master/map.png)
 - Step 2: [](https://github.com/bds-iota-hackathon/car-agents/blob/master/mapSelect.png)
 - Step 3: [](https://github.com/bds-iota-hackathon/car-agents/blob/master/startCharging.png)
 - Step 4: [](https://github.com/bds-iota-hackathon/car-agents/blob/master/paid.png)
